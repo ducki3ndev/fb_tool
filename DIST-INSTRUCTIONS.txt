@@ -1,0 +1,21 @@
+DIST PACKAGE INSTRUCTIONS
+
+Included files:
+- dist\fb_tool.exe  (main executable)
+- tools\scrcpy\    (scrcpy binaries and files, if present)
+- data\            (data files used by the app)
+- README.md
+
+Prerequisites on target machine:
+- Windows 10/11
+- adb available in PATH (https://developer.android.com/studio/releases/platform-tools)
+- If using Selenium features: Chrome installed and Internet for webdriver_manager, or provide chromedriver.exe next to the exe.
+
+How to run:
+1. Extract the ZIP to a folder on the target PC.
+2. Make sure `adb` is in PATH (open PowerShell and run `adb devices` to verify).
+3. Double-click `dist\fb_tool.exe` to run the GUI.
+
+Notes:
+- The app uses `adb` and may spawn scrcpy windows. If scrcpy doesn't run, ensure scrcpy.exe exists in the included `tools\scrcpy` folder or is installed system-wide.
+- If you want an installer (.msi/.exe) or to include chromedriver explicitly, ask me and I'll prepare it.
